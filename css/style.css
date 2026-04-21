@@ -1,0 +1,54 @@
+* {
+    /*Remover bordes del navegador*/
+    padding: 0;
+    margin: 0;
+}
+
+nav{
+    display: flex;/*Modo Flexbox*/
+    justify-content: space-evenly;/*Alineación Horizontal*/
+    align-items: center; /*Alineación Vertical*/
+    background-color: rgb(164, 253, 191); /*Color del fondo del nav*/
+}
+
+nav a{
+    font-size: 22px; /*Tamaño del texto*/
+    text-decoration: none; /*Quitar subrayado*/
+    font-weight: 500px; /*Grosor del texto*/
+    color: black; /*Color*/
+
+    padding: 16px; /*Espacio dentro del enlace*/
+    border-radius: 15px;
+    transition: 0.7s; /*Tiempo para voler al estado normal*/
+}
+
+nav a:hover{
+    background-color: beige; /*Color del fondo al pasar el mouse encima*/
+    transition: 0.7s; /*Tiempo para llenar de color el fondo*/
+}
+
+nav img{
+    width: 100px;
+}
+
+.servicios{
+    display: flex;
+    justify-content: space-evenly; /*Alineacion Horizontal*/
+    flex-wrap: wrap; /*Usar Varias Lineas*/
+    gap: 100px; /*Separar las tarjetas*/
+    margin-top: 20px; /*Separar las tarjetas del menú*/
+}
+.servicio img{
+    width: 250px;
+    height: 200px;
+    object-fit: cover; /*Para que la imagen llene el espacio sin deformarse*/
+    border-radius: 10px; /*Borde redondeado*/
+}
+
+.servicio{
+    display: flex;
+    flex-direction: column; /*Para odedenar los elementos en vertical*/
+    align-items: center; /*Alinear texto e imagen al centro*/
+    gap: 8px; /*Separación*/
+    margin: 10px; /*Separación*/
+}
